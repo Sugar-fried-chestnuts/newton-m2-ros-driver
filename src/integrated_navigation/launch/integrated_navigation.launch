@@ -1,0 +1,5 @@
+<launch>
+  <node pkg="integrated_navigation" type="integrated_navigation_node.py" name="integrated_navigation_node" output="screen">
+    <rosparam command="load" file="$(find integrated_navigation)/config/integrated_navigation.yaml" />
+  </node>
+</launch>

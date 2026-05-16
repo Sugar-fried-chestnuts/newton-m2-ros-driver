@@ -1,0 +1,8 @@
+port: /dev/ttyACM0        # 串口设备名。auto 表示自动尝试常见设备；也可手动填 /dev/ttyACM0 或 /dev/ttyACM1
+baud: 115200              # 串口波特率，需和设备实际配置一致
+frame_id_gps: gps_link    # GPFPD 消息 header.frame_id，用来标识 GPS 数据所在坐标系
+frame_id_imu: imu_link    # GTIMU 消息 header.frame_id，用来标识 IMU 数据所在坐标系
+topic_gpfpd: /GPFPD       # GPFPD 数据发布的话题名
+topic_gtimu: /GTIMU       # GTIMU 数据发布的话题名
+check_checksum: true      # 是否校验报文里的 NMEA 校验和
+reconnect_interval: 1.0   # 串口断开或找不到设备时的重试间隔，单位秒

@@ -1,0 +1,11 @@
+build/
+devel/
+log/
+.catkin_tools/
+
+__pycache__/
+*.pyc
+*.pyo
+
+.idea/
+.vscode/
